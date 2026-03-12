@@ -1,0 +1,12 @@
+{
+  "name": "ollama-chatbot",
+  "version": "1.0.0",
+  "description": "Simple command-line chatbot using Ollama and Node.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.13.6"
+  }
+}
